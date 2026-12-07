@@ -18,7 +18,7 @@ A Katalon Studio project for testing a synthetic `ORDER_CREATED` event over REST
 
    Wait for `Kafka ready` and `REST fixture ready`. The launcher copies the Kafka client JAR to `Drivers` before starting. Keep the terminal open. The broker uses `127.0.0.1:19092`, the topic is `qa.orders.v1`, and the API runs at `http://127.0.0.1:18080`.
 
-3. In Katalon Studio, open `KatalonRestKafkaQA.prj`. If the project was already open before starting the fixtures, reopen it to load the Kafka driver. Open **Test Suites → REST and Kafka Integration**, select the `default` profile, and click **Run**. Alternatively, open either test case and run it individually.
+3. In Katalon Studio, choose **File → Open Project** and select the folder containing `KatalonRestKafkaQA.prj`. If the project was already open before starting the fixtures, reopen it to load the Kafka driver. Open **Test Suites → REST and Kafka Integration**, select the `default` profile, and click **Run**. Alternatively, open either test case and run it individually.
 4. Check the execution result in the Katalon Log Viewer. Broker logs are written under `.runtime`.
 5. Press **Ctrl+C** in the fixture terminal to stop the local API and broker.
 
