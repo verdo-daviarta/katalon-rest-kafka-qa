@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Local REST API and Kafka broker.</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Local fixture base URL.</description>
+      <initValue>'http://127.0.0.1:18080'</initValue>
+      <name>apiBaseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Kafka bootstrap address.</description>
+      <initValue>'127.0.0.1:19092'</initValue>
+      <name>kafkaBootstrapServers</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Topic used for synthetic order events.</description>
+      <initValue>'qa.orders.v1'</initValue>
+      <name>kafkaTopic</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

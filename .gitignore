@@ -1,0 +1,10 @@
+/.classpath
+/.project
+/.settings/
+/.runtime/
+/bin/
+/build/
+/Drivers/*.jar
+/Libs/
+/Reports/
+*.log
