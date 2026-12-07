@@ -28,4 +28,3 @@ To start only the REST API, run `node fixtures/start.mjs --rest-only`, then sele
 
 Katalon calls `POST /fixtures/kafka` to request test data. The fixture uses Apache Kafka's console producer to publish the event with its generated UUID as the record key. Katalon reads directly from the broker with the Apache Kafka Java consumer. Each run uses a fresh UUID and starts at offsets captured before publication, which lets the test ignore old records and unrelated events.
 
-The project runs directly in Katalon Studio. Katalon Studio MCP is optional.
